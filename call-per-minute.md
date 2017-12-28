@@ -1,0 +1,1 @@
+cannot and will not allow more than 60 calls a minute. if you want to use this application, you will have to generate your own API from a website that supports it.
